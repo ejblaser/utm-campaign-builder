@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UTM Campaign Builder | Blaser Consulting</title><link rel="stylesheet" href="style.css"></head><body>
+<main><header><p class="brand">BLASER CONSULTING</p><h1>UTM Campaign Builder</h1><p>Build consistent campaign tracking links. Everything stays in your browser.</p></header>
+<div class="layout"><section><h2>Campaign settings</h2><form id="form">
+<label>Destination URL<input id="url" type="url" required placeholder="https://example.com/landing-page"></label>
+<div class="pair"><label>Source<input id="source" placeholder="linkedin"></label><label>Medium<input id="medium" required placeholder="social"></label></div>
+<label>Campaign<input id="campaign" required placeholder="product_launch"></label>
+<div class="pair"><label>Content (optional)<input id="content" placeholder="launch_post"></label><label>Term (optional)<input id="term"></label></div><label>Campaign ID (optional)<input id="id"></label>
+<label>Bulk mode: one source domain per line (optional)<textarea id="domains" rows="5" placeholder="example.com&#10;example.org"></textarea></label>
+<p class="hint">Bulk mode replaces Source with each listed domain. Existing UTM parameters are replaced; unrelated query parameters and fragments are preserved.</p>
+<div class="actions"><button type="submit">Generate links</button><button type="button" id="footer">Client footer preset</button><button type="reset">Reset</button></div></form></section>
+<section><h2>Results <span id="count"></span></h2><p id="status" role="status" aria-live="polite">Enter campaign details to begin.</p><div id="results"></div><div class="actions"><button id="copy" disabled>Copy links</button><button id="export" disabled>Export CSV</button></div></section></div>
+<footer>Developed by <a href="https://blaserconsulting.com/">Blaser Consulting</a>. Do not include passwords, personal information or confidential identifiers in tracking URLs.</footer></main><script type="module" src="app.mjs"></script></body></html>

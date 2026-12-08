@@ -1,22 +1,14 @@
-# Blaser Consulting Software Template
+# UTM Campaign Builder
 
-Reusable starting point for software developed by [Blaser Consulting](https://blaserconsulting.com/). This is a template, not an installable product.
+A free, local-first browser utility developed by Blaser Consulting. Generate individual campaign URLs or bulk client-footer tracking links. Supports source, medium, campaign, content, term and ID; preserves unrelated query parameters and fragments; exports CSV.
 
-## Start a project
-1. Use this template to create a new repository, initially private.
-2. Replace this README with the product name, purpose, features, requirements, install and usage instructions, screenshots, support links, and release information.
-3. Tailor the privacy and security policies to actual implementation and supported versions.
-4. Add source code and meaningful automated tests. Configure a project-specific CI workflow using the optional examples in docs/ci.
-5. Follow [the setup checklist](docs/PROJECT-SETUP.md) before publication.
+## Run locally
+Serve this directory with `python -m http.server 8000` and open http://localhost:8000/. The static files can also be deployed on an HTTPS website. No external dependencies or backend are needed. Browser clipboard access may require HTTPS or localhost.
 
-## Project documentation
-- [Contributing](CONTRIBUTING.md)
-- [Security](SECURITY.md)
-- [Privacy](PRIVACY.md)
-- [Changelog](CHANGELOG.md)
-- [Release process](docs/RELEASE-CHECKLIST.md)
-- [Maintenance](docs/MAINTENANCE.md)
+## Tests
+Run `node --test tests/*.test.mjs` with Node 24.
 
-Developed by Eric Blaser, Blaser Consulting, Auburn, Washington. Contact: eblaser@blaserconsulting.com.
+## Status
+Initial development version 0.1.0. Browser UI acceptance testing and deployment are pending. Read the privacy and security documentation before use.
 
-Licensed under the [MIT License](LICENSE). Confirm license suitability for each derived project.
+Developed by [Blaser Consulting](https://blaserconsulting.com/). MIT License.
