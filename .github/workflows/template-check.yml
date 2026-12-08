@@ -1,0 +1,17 @@
+name: Template checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  documentation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify required documentation
+        run: |
+          for file in README.md LICENSE PRIVACY.md SECURITY.md CHANGELOG.md CONTRIBUTING.md CODE_OF_CONDUCT.md; do
+            test -s "$file" || exit 1
+          done
