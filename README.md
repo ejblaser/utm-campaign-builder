@@ -9,6 +9,6 @@ Serve this directory with `python -m http.server 8000` and open http://localhost
 Run `node --test tests/*.test.mjs` with Node 24.
 
 ## Status
-Initial development version 0.1.0. Browser UI acceptance testing and deployment are pending. Read the privacy and security documentation before use.
+Version 1.0.0 release candidate. Browser acceptance checks run in GitHub Actions; public distribution is pending approval. Read the privacy and security documentation before use.
 
 Developed by [Blaser Consulting](https://blaserconsulting.com/). MIT License.

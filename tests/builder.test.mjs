@@ -6,3 +6,5 @@ test('rejects unsafe protocols and credentials',()=>{for(const u of ['javascript
 test('requires key fields',()=>assert.throws(()=>buildUrl('https://example.com',{...p,source:''})));
 test('bulk domains and invalid entries',()=>{const r=bulkBuild('https://example.com','ONE.com\nbad/path\ntwo.org',p);assert.equal(r.length,3);assert.equal(new URL(r[0].url).searchParams.get('utm_source'),'one.com');assert.ok(r[1].error);assert.ok(r[2].url)});
 test('csv escaping and formula protection',()=>assert.match(csv([{domain:'=a',url:'https://x.com/?q="a"'}]),/"'=a","https:\/\/x.com\/\?q=""a"""/));
+test('bounds input lengths and domain count',()=>{assert.throws(()=>buildUrl('https://example.com/'+ 'x'.repeat(4096),p));assert.throws(()=>buildUrl('https://example.com',{...p,term:'x'.repeat(513)}));assert.throws(()=>bulkBuild('https://example.com',Array(501).fill('one.com').join('\n'),p));assert.ok(bulkBuild('https://example.com','a'.repeat(64)+'.com',p)[0].error)});
+test('encodes campaign punctuation and Unicode',()=>{let u=new URL(buildUrl('https://example.com/?a=1',{...p,content:'Café & tea + 1'}));assert.equal(u.searchParams.get('utm_content'),'Café & tea + 1')});
