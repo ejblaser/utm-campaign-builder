@@ -1,11 +1,3 @@
 # Security Policy
 
-## Supported versions
-For each derived project, list supported versions before release. This template itself is not executable software.
-
-## Reporting security concerns
-Report privately to eblaser@blaserconsulting.com. If the derived repository enables GitHub private vulnerability reporting, add its verified reporting link here.
-
-Include affected version, environment, description, impact and relevant non-sensitive evidence. Never include real passwords, tokens, personal data or confidential customer information. Avoid public issues for security concerns.
-
-We aim to acknowledge reports promptly and coordinate remediation and disclosure. No guaranteed response or remediation deadline is implied. Maintain a record of fixes and notify affected users as appropriate.
+Version 1.0.x will be supported once released. Report security concerns privately to eblaser@blaserconsulting.com. Do not include real credentials or personal information. The application processes input locally, limits input sizes, rejects non-HTTP(S) destinations and embedded credentials, renders output as text and escapes CSV cells. Tracking URLs may themselves be shared with other services when used; do not include confidential data. No absolute security guarantee is made.
