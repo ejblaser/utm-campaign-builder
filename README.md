@@ -18,7 +18,7 @@ A free, open-source, local-first campaign link builder developed by [Blaser Cons
 
 ## Download and run
 
-[Download v1.0.0](https://github.com/ejblaser/utm-campaign-builder/releases/download/v1.0.0/UTM-Campaign-Builder-v1.0.0.zip) or browse [all releases](https://github.com/ejblaser/utm-campaign-builder/releases).
+[Download v1.0.1](https://github.com/ejblaser/utm-campaign-builder/releases/download/v1.0.1/UTM-Campaign-Builder-v1.0.1.zip) or browse [all releases](https://github.com/ejblaser/utm-campaign-builder/releases).
 
 Extract the archive, open a terminal in that folder and run:
 
